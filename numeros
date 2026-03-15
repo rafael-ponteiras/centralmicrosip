@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<contacts refresh="60">
+<contact name="Carlos Vicente" number="6601" info="Vendas-CDC"/>
+<contact name="Lucas Muraro" number="6602" info="Vendas-CDC"/>
+<contact name="Gurtavo Reinert" number="6603" info="Vendas-CDC"/>
+<contact name="Rafael Borges" number="6604" info="Vendas-CDC"/>
+<contact name="Neli" number="6605" info="Vendas-Pós Vendas"/>
+<contact name="Alan" number="6606" info="Vendas-ADM"/>
+<contact name="João Vitor" number="6607" info="Vendas-ADM"/>
+<contact name="PENDENTE" number="6608" info="Vendas-SDR"/>
+<contact name="Isabela / Bianca" number="6611" info="Financeiro-Adm"/>
+<contact name="Sheila" number="6612" info="Financeiro-Conta a Pagar"/>
+<contact name="Juliana" number="6613" info="Financeiro-Conta a Receber"/>
+<contact name="Mari" number="6614" info="Financeiro-Tesouraria"/>
+<contact name="Rafael Silva" number="6615" info="Financeiro-ADM"/>
+<contact name="Maurice" number="6616" info="Financeiro-Head Controladoria"/>
+<contact name="Beto" number="6620" info="Facilits"/>
+<contact name="Tatiane" number="6621" info="Little Joe"/>
+<contact name="Camilla" number="6622" info="Marketing"/>
+<contact name="Guilerme" number="6623" info="Little Joe-Operacional"/>
+<contact name="Deize" number="6630" info="Produção-Manufatura"/>
+<contact name="Julio" number="6631" info="Backoffice"/>
+<contact name="Odair" number="6632" info="Backoffice"/>
+<contact name="João Lukas" number="6633" info="Backoffice"/>
+<contact name="Rafael Albino" number="6635" info="Supply-Logistica"/>
+<contact name="Jeison" number="6636" info="Supply-Expedição"/>
+<contact name="Marilene" number="6637" info="Supply-Expedição"/>
+<contact name="Daniele" number="6638" info="Supply-Estoque"/>
+<contact name="Risoneide" number="6639" info="Supply-Estoque"/>
+<contact name="Paulo" number="6640" info="Supply-Qualidade"/>
+<contact name="Leia Rosa" number="6680" info="Diretoria"/>
+<contact name="Fábio Rodrigues" number="6681" info="Diretoria"/>
+<contact name="Bernardo" number="6609" info="Diretoria"/>
+<contact name="Viviane" number="6650" info="RH"/>
+<contact name="Amanda" number="6651" info="RH"/>
+<contact name="Graça" number="6652" info="RH"/>
+<contact name="Vieira" number="6646" info="Supply-ADM"/>
+<contact name="Adriana" number="6643" info="Supply-Compras"/>
+<contact name="Arthur" number="6644" info="Supply-Compras"/>
+<contact name="Lucio" number="6645" info="Supply-Comex"/>
+<contact name="Neide" number="6641" info="Supply-PCP"/>
+<contact name="Andersom" number="6642" info="Supply-PCP"/>
+<contact name="Marcos Rocha" number="6660" info="Tecnumfer-Comercial"/>
+<contact name="Daniel B." number="6661" info="Tecnumfer-Engenharia"/>
+<contact name="Jose Gregorio" number="6662" info="Tecnumfer-Engenharia"/>
+<contact name="Carlos Eduardo" number="6663" info="Tenunfer-ADM"/>
+<contact name="Carlos" number="6655" info="TI"/>
+<contact name="Lucas" number="6656" info="TI"/>
+<contact name="Rafael Ubano" number="6657" info="TI"/>
+<contact name="Central" number="6699" info="Central"/>
+<contact name="Marcelo" number="6647" info="Supply-ADM"/>
+</contacts>
